@@ -42,6 +42,10 @@ npm run check:links
 
 현재 저장소는 사용자 승인에 따라 공개로 전환했습니다. 이후 `main`에 콘텐츠·사이트 변경을 업로드하면 같은 워크플로로 갱신됩니다.
 
+- [게시된 학습 사이트](https://taeyangmoon.github.io/ignite2026/)
+- [인쇄/PDF용 학습 자료](https://taeyangmoon.github.io/ignite2026/guide.html)
+- [배포 워크플로 실행 기록](https://github.com/Taeyangmoon/ignite2026/actions/workflows/pages.yml)
+
 ## 콘텐츠 정책과 한계
 
 원문 전체를 확인하고 Azure, 데이터·Fabric, Foundry, GitHub, Copilot, Microsoft IQ, 보안, Windows·Edge의 학습 흐름으로 재구성했습니다. 모든 세부 기능의 API·가격·지역·라이선스를 망라하지 않습니다. 원문은 그대로 복제하지 않고 한국어 설명과 자체 학습 질문을 작성했으며 항목마다 원문에 수록된 공식 링크를 연결합니다.
